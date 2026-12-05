@@ -1,0 +1,4 @@
+﻿photo_1.jpg | <div class="fn value">
+<a rel="nofollow" class="external text" href="https://500px.com/reinhardonasch1">Reinhard Onasch</a></div> | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Angkor_Wat_Sunrise_(209237385).jpeg
+photo_2.jpg | <a href="//commons.wikimedia.org/wiki/User:Christophe95" title="User:Christophe95">Christophe95</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Angkor_Wat_at_sunrise_5.jpg
+photo_3.jpg | <a href="//commons.wikimedia.org/wiki/User:Christophe95" title="User:Christophe95">Christophe95</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Angkor_Wat_at_sunrise_3.jpg

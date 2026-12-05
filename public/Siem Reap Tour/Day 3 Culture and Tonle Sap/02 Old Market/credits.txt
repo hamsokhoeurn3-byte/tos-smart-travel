@@ -1,0 +1,3 @@
+﻿photo_1.jpg | <a href="//commons.wikimedia.org/wiki/User:Hzh" title="User:Hzh">Hzh</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:A_view_of_the_Old_Market_in_Siem_Reap.JPG
+photo_2.jpg | <a rel="nofollow" class="external text" href="https://web.archive.org/web/20161027063800/http://www.panoramio.com/user/7629569?with_photo_id=89233508">semsaran</a> | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Sangkat_Phsar_Chas,_Phnom_Penh,_Cambodia_-_panoramio_(1).jpg
+photo_3.jpg | <a rel="nofollow" class="external text" href="https://web.archive.org/web/20161027063755/http://www.panoramio.com/user/7629569?with_photo_id=89233502">semsaran</a> | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Sangkat_Phsar_Chas,_Phnom_Penh,_Cambodia_-_panoramio.jpg

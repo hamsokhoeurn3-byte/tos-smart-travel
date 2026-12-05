@@ -1,0 +1,3 @@
+﻿photo_1.jpg | <bdi><a href="https://www.wikidata.org/wiki/Q28147777" class="extiw" title="d:Q28147777"><span title="Spanish photographer">Diego Delso</span></a></bdi> | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pre_Rup,_Angkor,_Camboya,_2013-08-16,_DD_13.JPG
+photo_2.jpg | <a href="//commons.wikimedia.org/wiki/User:Jakubhal" title="User:Jakubhal">Jakub Hałun</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:20171127_Pre_Rup_Angkor_5234_DxO.jpg
+photo_3.jpg | <a href="//commons.wikimedia.org/wiki/User:Halavar" title="User:Halavar">Marcin Konsek</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2016_Angkor,_Pre_Rup_(09).jpg

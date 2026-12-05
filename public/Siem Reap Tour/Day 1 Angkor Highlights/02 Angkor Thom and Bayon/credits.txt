@@ -1,0 +1,3 @@
+﻿photo_1.jpg | <bdi><a href="https://www.wikidata.org/wiki/Q28147777" class="extiw" title="d:Q28147777"><span title="Spanish photographer">Diego Delso</span></a></bdi> | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bayon,_Angkor_Thom,_Camboya,_2013-08-17,_DD_37.JPG
+photo_2.jpg | <bdi><a href="https://www.wikidata.org/wiki/Q28147777" class="extiw" title="d:Q28147777"><span title="Spanish photographer">Diego Delso</span></a></bdi> | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bayon,_Angkor_Thom,_Camboya,_2013-08-16,_DD_09.jpg
+photo_3.jpg | <a href="//commons.wikimedia.org/wiki/User:Satdeep_Gill" title="User:Satdeep Gill">Satdeep Gill</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bayon_temple_at_Angkor_Thom_01.jpg

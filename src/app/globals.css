@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-mist font-body text-ink antialiased; }
+  h1, h2, h3 { @apply font-display tracking-tight text-navy; }
+  :focus-visible { outline: 2px solid #E0A93B; outline-offset: 2px; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5; }
+  .section { @apply py-16 md:py-20; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors; }
+  .btn-gold { @apply bg-gold text-navy hover:bg-gold-400; }
+  .btn-navy { @apply bg-navy text-white hover:bg-navy-800; }
+  .btn-line { @apply border border-white/40 text-white hover:bg-white/10; }
+  .field { @apply w-full rounded-lg border border-navy/20 bg-white px-3 py-2.5 text-sm focus:border-emerald focus:outline-none; }
+  .label { @apply mb-1 block text-sm font-medium text-navy; }
+  .prose-legal h2 { @apply mt-8 text-xl; }
+  .prose-legal p, .prose-legal li { @apply mt-3 leading-relaxed text-ink/80; }
+  .prose-legal ul { @apply list-disc pl-5; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise { animation: none !important; }
+}

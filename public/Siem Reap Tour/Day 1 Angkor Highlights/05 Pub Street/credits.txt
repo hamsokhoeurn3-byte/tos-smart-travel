@@ -1,0 +1,3 @@
+﻿photo_1.jpg | Radosław Botev | CC BY 3.0 pl | https://commons.wikimedia.org/wiki/File:Pub_Street,_Siem_Reap.jpg
+photo_2.jpg | <bdi><a href="//commons.wikimedia.org/wiki/User:DerFussi" title="User:DerFussi">Stefan Fussan</a></bdi> | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Siem_Reap_Pub_Street.jpg
+photo_3.jpg | <a href="//commons.wikimedia.org/wiki/User:Christophe95" title="User:Christophe95">Christophe95</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Siem_Reap_Pub_Street_02.jpg

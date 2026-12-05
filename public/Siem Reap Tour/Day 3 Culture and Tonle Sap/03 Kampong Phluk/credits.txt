@@ -1,0 +1,3 @@
+﻿photo_1.jpg | <a href="//commons.wikimedia.org/wiki/User:PsamatheM" class="mw-redirect" title="User:PsamatheM">PsamatheM</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:03-Kampong_Phluk-nX-44.jpg
+photo_2.jpg | <a href="//commons.wikimedia.org/wiki/User:Tournasol7" title="User:Tournasol7">Krzysztof Golik</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kampong_Phlouk_(32).jpg
+photo_3.jpg | <a href="//commons.wikimedia.org/wiki/User:Tournasol7" title="User:Tournasol7">Krzysztof Golik</a> | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Houses_on_the_water_in_Kampong_Phlouk.jpg
